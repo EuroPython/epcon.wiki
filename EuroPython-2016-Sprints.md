@@ -14,7 +14,7 @@
     - Improve the CONTRIBUTION/GET_STARTED documentation. Give details on the models/domain parts.
     - Cleanup users with duplicate accounts.
     - Fix the issue with the previous dot (maybe the merge would fix this).
-    - Update to Django 1.8, check dependencies with Django CMS.
+    - [Update to Django 1.8](https://github.com/patrick91/epcon/tree/sprint/upgrade-django), check dependencies with Django CMS. 
     - Python 3?
 
   - Not critical
