@@ -1,0 +1,30 @@
+- Features
+  - Be able to manage cancelled talks.
+  - REST API for some tools (mobile app, access from ep-tools....).
+  - Management of volunteers and tasks.
+  - Connect the ticket search app to the database or REST API.
+  - Add more "types" of participants: "keynote", "sponsor".
+  - Tinder-like interface for talk votings, or something more dynamic. (Right now, the position of the talk influences the voting).
+  - Management for financial aid.
+  - Scheduler/Queue (Celery) for mailings.
+  - 
+
+- Bugs to fix
+  - Critical
+    - Improve the setup, be able to startup without an initial DB.
+    - Improve the CONTRIBUTION/GET_STARTED documentation. Give details on the models/domain parts.
+    - Cleanup users with duplicate accounts.
+    - Fix the issue with the previous dot (maybe the merge would fix this).
+    - Update to Django 1.8, check dependencies with Django CMS.
+    - Python 3?
+
+  - Not critical
+    - Remove the SIM card sale part.
+    - Manage refunds through the website.
+    - Should we use PostgreSQL instead SQLite.
+
+
+- Ideas on the refactoring
+  - We need tests
+  - Merge of `p3` and `conference`
+  - Simplify the codebase
