@@ -7,7 +7,6 @@
   - Tinder-like interface for talk votings, or something more dynamic. (Right now, the position of the talk influences the voting).
   - Management for financial aid.
   - Scheduler/Queue (Celery) for mailings.
-  - 
 
 - Bugs to fix
   - Critical
