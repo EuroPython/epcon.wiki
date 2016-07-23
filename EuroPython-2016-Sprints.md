@@ -15,7 +15,10 @@
     - Improve the CONTRIBUTION/GET_STARTED documentation. 
     - Give details on the models/domain parts in the documentation, e.g., how to modify the talks, users.
     - Cleanup users with duplicate accounts.
-    - Fix the issue with duplicate accounts. (maybe the merge would fix this).
+    - Fix the issue with duplicate accounts.
+      - It seems that the current codebase is using some features of django_social_auth that are not supported by the current version of django_social_auth. An update Django (specific version TBC).
+      - Another detail is that django_social_auth is deprecated and the recommended module to do this is python_social_auth.
+        
     - [Update to Django 1.8](https://github.com/patrick91/epcon/tree/sprint/upgrade-django), check dependencies with Django CMS. 
     - Python 3?
 
