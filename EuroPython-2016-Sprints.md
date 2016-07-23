@@ -7,6 +7,7 @@
   - Tinder-like interface for talk votings, or something more dynamic. (Right now, the position of the talk influences the voting).
   - Management for financial aid.
   - Scheduler/Queue (Celery) for mailings.
+  - https://en.wikipedia.org/wiki/Single_transferable_vote for the talk voting
 
 - Bugs to fix
   - Critical
@@ -20,6 +21,7 @@
 
   - Not critical
     - Remove the SIM card sale part.
+    - Remove the left-side menu in the schedule page for mobiles.
     - Manage refunds through the website.
     - Should we use PostgreSQL instead SQLite.
 
